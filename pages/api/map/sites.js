@@ -4,9 +4,13 @@ import { OVERPASS_ENDPOINT, buildConstructionQuery, normalizeConstruction } from
 
 export default async function handler(req, res) {
   const bbox = req.query.bbox
+  // Bound queueing, network transfer, and JSON parsing to one request budget.
+  const controller = new AbortController()
+  const timeoutId = setTimeout(() => controller.abort(), 12000)
   try {
     const upstream = await fetch(OVERPASS_ENDPOINT, {
       method: 'POST',
+      signal: controller.signal,
       headers: {
         'Content-Type': 'application/x-www-form-urlencoded',
         'User-Agent': 'contechnews-map/1.0 (https://www.contechnews.com)',
@@ -16,9 +20,19 @@ export default async function handler(req, res) {
     })
     if (!upstream.ok) throw new Error('overpass ' + upstream.status)
     const json = await upstream.json()
+    // Overpass can return HTTP 200 with a runtime error or partial results.
+    if (json && json.remark) throw new Error('overpass: ' + json.remark)
+    if (!json || !Array.isArray(json.elements)) throw new Error('overpass invalid response')
     res.setHeader('Cache-Control', 's-maxage=86400, stale-while-revalidate=604800')
     res.status(200).json(normalizeConstruction(json))
   } catch (e) {
-    res.status(200).json({ error: String(e.message || e), points: [] })
+    res.setHeader('Cache-Control', 'no-store')
+    res.status(200).json({
+      error: controller.signal.aborted ? 'overpass request timed out' : String(e.message || e),
+      points: [],
+    })
+  } finally {
+    clearTimeout(timeoutId)
   }
 }
+
