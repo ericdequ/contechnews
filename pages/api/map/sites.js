@@ -1,6 +1,10 @@
 // Live construction-zone data — proxies OSM Overpass (free, libre, ODbL)
 // server-side and returns the MapExplorer contract.
-import { OVERPASS_ENDPOINT, buildConstructionQuery, normalizeConstruction } from '@/lib/map/overpass'
+import {
+  OVERPASS_ENDPOINT,
+  buildConstructionQuery,
+  normalizeConstruction,
+} from '@/lib/map/overpass'
 
 export default async function handler(req, res) {
   const bbox = req.query.bbox
@@ -23,7 +27,10 @@ export default async function handler(req, res) {
     // Overpass can return HTTP 200 with a runtime error or partial results.
     if (json && json.remark) throw new Error('overpass: ' + json.remark)
     if (!json || !Array.isArray(json.elements)) throw new Error('overpass invalid response')
-    res.setHeader('Cache-Control', 's-maxage=86400, stale-while-revalidate=604800')
+    res.setHeader(
+      'Cache-Control',
+      'public, max-age=60, s-maxage=86400, stale-while-revalidate=604800'
+    )
     res.status(200).json(normalizeConstruction(json))
   } catch (e) {
     res.setHeader('Cache-Control', 'no-store')
@@ -35,4 +42,3 @@ export default async function handler(req, res) {
     clearTimeout(timeoutId)
   }
 }
-
