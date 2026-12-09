@@ -1,0 +1,18 @@
+# ConTechNews
+
+> Learn about the latest in construction technology.
+
+Your construction tech news.
+
+## Start here
+
+- [Home](https://www.contechnews.com/): the newest articles
+- [All articles](https://www.contechnews.com/blog): every post, newest first
+- [Tags](https://www.contechnews.com/tags): articles grouped by topic
+- [Map](https://www.contechnews.com/map): a visual map of the topics covered and how they connect
+- [About](https://www.contechnews.com/about): who writes this and why
+- [Projects](https://www.contechnews.com/projects): related projects and sites
+
+## Optional
+
+- [Sitemap](https://www.contechnews.com/sitemap.xml): every article URL
