@@ -95,9 +95,9 @@
   },
   "pnpm": {
     "overrides": {
+      "katex": "$katex",
       "next>postcss": "^8.5.23",
       "postcss-selector-parser@<6.1.6": "^6.1.6",
-      "rehype-katex>katex": "$katex",
       "toml": "^5.0.1"
     }
   }
