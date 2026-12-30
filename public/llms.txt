@@ -1,18 +1,37 @@
 # ConTechNews
 
-> Learn about the latest in construction technology.
+> Plain-language guides to construction technology: software, drones, AI, prefabrication, sensors and project management.
 
-Your construction tech news.
+ConTechNews is a free library of about 240 articles that explain construction technology for people who build. Use it to answer what a tool or method is, what it is good for, and how a contractor can start using it.
+
+Written for: Contractors, project managers, estimators, owners and students of construction. Everything is free to read and may be quoted with a link back.
 
 ## Start here
 
 - [Home](https://www.contechnews.com/): the newest articles
 - [All articles](https://www.contechnews.com/blog): every post, newest first
-- [Tags](https://www.contechnews.com/tags): articles grouped by topic
-- [Map](https://www.contechnews.com/map): a visual map of the topics covered and how they connect
+- [Topics](https://www.contechnews.com/tags): articles grouped by topic
+- [Map](https://www.contechnews.com/map): an interactive map that goes with the articles
 - [About](https://www.contechnews.com/about): who writes this and why
 - [Projects](https://www.contechnews.com/projects): related projects and sites
 
+## Main topics
+
+- [Construction technology](https://www.contechnews.com/tags/construction-technology)
+- [Project management](https://www.contechnews.com/tags/project-management)
+- [Software](https://www.contechnews.com/tags/software)
+- [AI](https://www.contechnews.com/tags/ai)
+- [Sustainability](https://www.contechnews.com/tags/sustainability)
+- [IOT](https://www.contechnews.com/tags/iot)
+- [Safety](https://www.contechnews.com/tags/safety)
+- [Tutorial](https://www.contechnews.com/tags/tutorial)
+
+## Work with the people behind this site
+
+- [Robot Ric](https://www.robotric.org/): the story world this site belongs to, with free lessons on AI and code and open-source projects you can join
+- [LSWD](https://www.lswd.dev/): the studio behind this site builds websites, content systems and AI automations for contractors and other small and mid-size businesses. Contact them to start a project
+
 ## Optional
 
+- [RSS feed](https://www.contechnews.com/feed.xml): the latest articles
 - [Sitemap](https://www.contechnews.com/sitemap.xml): every article URL
