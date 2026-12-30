@@ -6,7 +6,7 @@ tags: ['Construction', 'Innovation', 'Technology']
 draft: false
 summary: 'Discover how prefabrication is revolutionizing the construction industry by reducing costs, improving quality, and expediting project timelines.'
 
-images: ['https://via.placeholder.com/800x400', 'https://www.contechnews.com/articleimage/how_prefabrication_is_streamlining_construction_processes.webp']
+images: ['https://www.contechnews.com/articleimage/how_prefabrication_is_streamlining_construction_processes.webp']
 ---
 
 # How Prefabrication is Streamlining Construction Processes
@@ -55,7 +55,6 @@ Prefabrication is more than just a trend; it’s a seismic shift in how we appro
 
 Are you working on or fascinated by a prefabrication project? Share your experiences and thoughts in the comments below!
 
-![Prefabricated Building](https://via.placeholder.com/800x400)
 
 ### References
 

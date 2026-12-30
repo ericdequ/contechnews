@@ -1,7 +1,20 @@
-# Allow all search engine robots to crawl and index the site
+# Everyone may read this site, including AI assistants and search engines.
 User-agent: *
 Allow: /
 
-# Specify the location of the sitemap
-Sitemap: https://www.contechnews.com/sitemap.xml
+User-agent: GPTBot
+Allow: /
 
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://www.contechnews.com/sitemap.xml

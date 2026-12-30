@@ -84,5 +84,4 @@ What do you think about using tech in construction? Share your thoughts and let'
 ---
 
 Happy Building,
-[Your Name]
 

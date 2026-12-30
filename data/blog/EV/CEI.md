@@ -32,7 +32,7 @@ These aren't just sculptures.
 They’re **monuments of transmission and transformation**.
 
 Learn more about the concept here:  
-👉 [CDL: Cleo, Leo, Deo Crystal Obelisks](https://example.com/crystal-obelisk-info)
+👉 CDL: Cleo, Leo, Deo Crystal Obelisks
 
 Each **CDL Obelisk** acts as:
 
