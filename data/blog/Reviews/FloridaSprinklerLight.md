@@ -6,14 +6,14 @@ tags: ['Irrigation', 'Lighting', 'Florida Sprinkler & Light', 'Review', 'Landsca
 draft: false
 summary: 'A detailed review of Florida Sprinkler & Light, highlighting their exceptional irrigation and outdoor lighting services, ideal for construction projects in Central Florida.'
 
-images: ['https://www.floridasprinklerlight.com/FSL_logo.jpg']
+images: ['https://www.contechnews.com/articleimage/shared/florida-sprinkler/FSL_logo.webp']
 ---
 
 ## 🌟 Florida Sprinkler & Light: Precision and Reliability in Landscape Solutions
 
 Recently, I had the pleasure of collaborating with [Florida Sprinkler & Light](https://www.floridasprinklerlight.com/), and I am thrilled to share my experience with their outstanding sprinkler repair and outdoor lighting services, perfect for construction projects.
 
-![Landscape Lighting](https://www.floridasprinklerlight.com/FSL_logo.jpg)
+![Landscape Lighting](https://www.contechnews.com/articleimage/shared/florida-sprinkler/FSL_logo.webp)
 
 ### The Essence of Florida Sprinkler & Light
 

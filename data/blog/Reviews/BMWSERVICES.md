@@ -6,14 +6,14 @@ tags: ['Brick Paving', 'BMW Services', 'Review', 'Outdoor Living']
 draft: false
 summary: 'A detailed review of BMW Services and their exceptional brick paving craftsmanship in Clermont, Florida.'
 
-images: ['https://www.quantumcybersolutions.com/bmw/img/portfolio/real_pathway.webp']
+images: ['https://www.contechnews.com/articleimage/shared/qcs/bmw/img/portfolio/real_pathway.webp']
 ---
 
 ## 🌟 BMW Services: Crafting Dreams, Building Legacies
 
 Recently, I had the incredible opportunity to work with [BMW Services](https://www.bmwpaving.com/), and I am thrilled to share my experience with their outstanding craftsmanship and dedication.
 
-![Praver Pool Deck](https://www.quantumcybersolutions.com/bmw/img/portfolio/real_pathway.webp)
+![Praver Pool Deck](https://www.contechnews.com/articleimage/shared/qcs/bmw/img/portfolio/real_pathway.webp)
 
 ### The Essence of BMW Services
 

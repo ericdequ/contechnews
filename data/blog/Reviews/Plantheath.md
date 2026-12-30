@@ -6,14 +6,14 @@ tags: ['Nature', 'Technology', 'Holistic Health', 'Blog Review']
 draft: false
 summary: 'A detailed review of the PlantHealth blog, highlighting its insightful articles on the intersection of nature, technology, and holistic health.'
 
-images: ['https://www.plantheath.com/logoo-removebg.webp']
+images: ['https://www.contechnews.com/articleimage/shared/plantheath/logoo-removebg.webp']
 ---
 
 ## 🌟 PlantHealth Blog: Bridging Nature and Technology for Holistic Wellness
 
 The [PlantHealth blog](https://www.plantheath.com/blog) is a treasure trove of knowledge at the intersection of nature, technology, and holistic health. This platform offers a unique blend of scientific insights and practical advice for integrating natural elements into modern life.
 
-![PlantHealth Blog](https://www.plantheath.com/logoo-removebg.webp)
+![PlantHealth Blog](https://www.contechnews.com/articleimage/shared/plantheath/logoo-removebg.webp)
 
 ### The Essence of PlantHealth Blog
 
