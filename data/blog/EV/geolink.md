@@ -4,7 +4,7 @@ date: '2025-05-02'
 tags: ['geothermal', 'renewable energy', 'infrastructure', 'HVDC', 'energy transition']  
 draft: false  
 summary: "Explore how tapping deep geothermal reservoirs across the Atlantic can phase out fossil‑fuel pipelines and feed next‑generation undersea HVDC interconnectors for a resilient, carbon‑free Global grid."  
-images: ['https://www.rics-notebook.com/articleimage/Energy/GeoLinkInfrastructure.png']  
+images: ['https://www.contechnews.com/articleimage/shared/rics-notebook/articleimage/Energy/GeoLinkInfrastructure.webp']  
 
 ---
 

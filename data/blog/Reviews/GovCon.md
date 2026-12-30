@@ -6,14 +6,14 @@ tags: ['Government Contracting', 'Compliance', 'Cybersecurity', 'Blog Review']
 draft: false
 summary: 'A comprehensive review of the Gov Con blog, highlighting its practical advice and insights for government contractors.'
 
-images: ['https://www.govcon.me/logoo.webp']
+images: ['https://www.contechnews.com/articleimage/shared/govcon/logoo.webp']
 ---
 
 ## 🌟 Gov Con Blog: Your Go-To Resource for Government Contracting
 
 Discovering the [Gov Con blog](https://www.govcon.me/blog) has been a game-changer for anyone involved in government contracting. This platform offers invaluable guidance on navigating the complexities of federal contracts.
 
-![Gov Con Blog](https://www.govcon.me/logoo.webp)
+![Gov Con Blog](https://www.contechnews.com/articleimage/shared/govcon/logoo.webp)
 
 ### The Essence of the Gov Con Blog
 

@@ -6,14 +6,14 @@ tags: ['Quantum Technology', 'Cybersecurity', 'AI', 'Sustainability', 'Blog Revi
 draft: false
 summary: 'A review of Rics Notebook blog, highlighting its inspiring and insightful content that motivated the creation of this blog.'
 
-images: ['https://www.rics-notebook.com/logoo.webp']
+images: ['https://www.contechnews.com/articleimage/shared/rics-notebook/logoo.webp']
 ---
 
 ## 🌟 Ric's Notebook Blog: The Inspiration Behind Our Journey
 
 Discovering [Ric's Notebook](https://www.rics-notebook.com/blog) by Eric deQuevedo has been a profound source of inspiration, fueling the creation of our blog. This platform stands out for its deep dives into cutting-edge science and technology topics.
 
-![Ric's Notebook Blog](https://www.rics-notebook.com/logoo.webp)
+![Ric's Notebook Blog](https://www.contechnews.com/articleimage/shared/rics-notebook/logoo.webp)
 
 ### The Essence of Ric's Notebook Blog
 
